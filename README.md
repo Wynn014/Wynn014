@@ -1,4 +1,4 @@
-# Hi, I'm Wynn 👋
+# Hi, I'm Wyn
 
 I am an IT freshman and an aspiring Network Automation Engineer. Instead of just waiting for college classes to start, I am actively using my free time to build a solid foundation in programming logic, system environments, and core networking concepts.
 
