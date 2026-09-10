@@ -10,8 +10,8 @@ I am an IT freshman and an aspiring Network Automation Engineer. Instead of just
 | :--- | :--- |
 | **Programming Logic** | C++, Python, HTML, CSS, JS, Javascript (Currently mastering fundamentals) |
 | **Operating Systems** | Linux CLI, bash (Learning terminal commands & environment) |
-| **Networking Tools** | Cisco Packet Tracer(Basic Topologies), Linux CLI, Bash, Windows OpenSSH, WSL Ubuntu, Termux (Mobile Development) |
-| **Networking Stack** | TCP/IP, Local Subnetting, SSH Remote Management, Network Diagnostics, IP Adressing |
+| **Networking Tools** | Cisco Packet Tracer, OpenWrt, Linux CLI / Bash, Windows OpenSSH, WSL (Ubuntu), TrueNAS SCALE |
+| **Networking Stack** | TCP/IP, Local Subnetting, WAN/LAN Bridging, NAT & Firewall Rules (iptables), DHCP (dnsmasq), SSH Remote Management |
 | **Cloud** | AWS Amplify, Git, Versel | Version Control & Deployment |
 ---
 
@@ -23,6 +23,8 @@ I am an IT freshman and an aspiring Network Automation Engineer. Instead of just
 * 📱 **Mobile-to-PC Remote Systems Lab:** Transforming a mobile device into a portable command center by configuring secure SSH sessions with Windows OpenSSH and Termux, allowing for real-time remote execution, WSL (Ubuntu) navigation, and system management.
 * 🛜**Network Diagnostics & Packet Flow:** Actively verifying local subnets, testing gateway latencies via ICMP ping, analyzing active TCP ports with `netstat`, and mapping out local network communication paths.
 * 📶**Network Infrastructure Modeling:** Building and testing fundamental routing layouts and topologies using Cisco Packet Tracer.
+* 📶**Network Infrastructure & Services**: Setting up and configuring custom firmware via OpenWrt on legacy hardware, managing switch VLAN bindings, debugging DHCP handshakes, and configuring firewall rules and NAT masquerading.
+* 📶**Network Storage & Local Architecture**: Exploring and deploying TrueNAS SCALE for local network storage, data management, and secure home lab services.
 
 ---
 
