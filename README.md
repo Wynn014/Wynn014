@@ -9,7 +9,7 @@ I am an IT freshman and an aspiring Cloud Network Automation Engineer. I am acti
 | Category | Technologies / Tools |
 | :--- | :--- |
 | **Programming Logic** | C++, Python, HTML, CSS, JS, Javascript (Currently mastering fundamentals) |
-| **Operating Systems** | Linux CLI, bash (Learning terminal commands & environment) |
+| **Operating Systems** | Linux Arch, Ubuntu, bash (Learning terminal commands & environment) |
 | **Networking Tools** | Cisco Packet Tracer, OpenWrt, Linux CLI / Bash, Windows OpenSSH, WSL (Ubuntu), TrueNAS SCALE, OpenWrt |
 | **Networking Stack** | TCP/IP, Local Subnetting, WAN/LAN Bridging, NAT & Firewall Rules (iptables), DHCP (dnsmasq), SSH Remote Management |
 | **Cloud** | AWS Amplify, Git, Versel | Version Control & Deployment |
