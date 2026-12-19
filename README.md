@@ -51,3 +51,4 @@ I am a first-year BSIT student and an aspiring Cloud & Network Automation Engine
 
 - [LinkedIn](https://www.linkedin.com/in/whinzen-ayhon-580a65436/)
 - [Instagram (@w1znn_)](https://www.instagram.com/w1znn_/)
+- [Facebook](https://www.facebook.com/whinzen.ayhon)
