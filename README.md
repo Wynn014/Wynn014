@@ -1,6 +1,6 @@
 # Hi, I'm Wyn
 
-I am a first-year BSIT student and an aspiring Cloud & Network Automation Engineer. Even early in my degree, I have learned a lot by diving straight into real systems: daily-driving and customizing Arch Linux on Wayland, running my own OpenWrt and TrueNAS home lab over Tailscale, and shipping practical Python, C, and GitHub Actions automations.
+I am a first-year BSIT student and an aspiring Cloud & Network Automation Engineer. Beyond programming fundamentals, I am actively exploring broader areas across Linux systems, networking, cloud, and automation by diving straight into real setups: daily-driving and customizing Arch Linux on Wayland, running my own OpenWrt and TrueNAS home lab over Tailscale, and shipping practical Python, C, and GitHub Actions workflows.
 
 ---
 
