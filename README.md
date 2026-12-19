@@ -8,7 +8,7 @@ I am a first-year BSIT student and an aspiring Cloud & Network Automation Engine
 
 | Category | Technologies / Tools |
 | :--- | :--- |
-| **Languages & Scripting** | C++, Python, C, Java, Lua, Bash / Shell, JavaScript, HTML, CSS, Astro |
+| **Languages & Scripting** | C++, Python, C, Java, Lua, Bash / Shell, JavaScript, HTML, CSS |
 | **Linux & Desktop Systems** | Arch Linux (daily driver), Hyprland (Lua), Wayland, Caelestia Shell (Quickshell / QML), GTK3 (`gtk-layer-shell`), systemd (`systemd --user` timers), Ubuntu, WSL |
 | **Networking & Home Lab** | Cisco Packet Tracer, OpenWrt, TrueNAS SCALE (SMB), Tailscale (Mesh VPN), Windows OpenSSH, Termux, Linux CLI |
 | **Networking Concepts** | TCP/IP, Local Subnetting, WAN/LAN Bridging, VLANs, NAT & Firewall Rules (`iptables`), DHCP (`dnsmasq`), SSH Remote Management |
@@ -20,7 +20,7 @@ I am a first-year BSIT student and an aspiring Cloud & Network Automation Engine
 
 - **[dotfiles](https://github.com/Wynn014/dotfiles)**: Public Arch Linux + Hyprland (Lua) + Caelestia Shell setup with custom Python/GTK3 overlays, Hyprland IPC per-workspace wallpaper switching, and a native C Wayland idle dimmer (`ext-idle-notify-v1`).
 - **[kumpleto-ph](https://github.com/Wynn014/kumpleto-ph)**: Hackathon web app focused on clear, trustworthy Philippine government information.
-- **[wyn-gitgame](https://github.com/Wynn014/wyn-gitgame)**: Interactive Astro web project for learning Git workflows.
+- **[wyn-gitgame](https://github.com/Wynn014/wyn-gitgame)**: Interactive web project for learning Git workflows.
 - **[Networking](https://github.com/Wynn014/Networking)**: Personal networking study notes, topologies, and Packet Tracer labs.
 
 ---
