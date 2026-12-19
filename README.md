@@ -44,3 +44,10 @@ I am a first-year BSIT student and an aspiring Cloud & Network Automation Engine
 - [ ] **Phase 2: Advanced Networking & Scripting:** Deep dive into routing/switching protocols, CCNA-level fundamentals, and Python network automation libraries (Netmiko, Paramiko).
 - [ ] **Phase 3: Cloud & Infrastructure-as-Code:** Cloud certifications, Terraform, CI/CD, and cloud network architecture design.
 - [ ] **Phase 4: Enterprise Architecture:** Large-scale multi-cloud and global network engineering.
+
+---
+
+## 🔗 Connect
+
+- [LinkedIn](https://www.linkedin.com/in/whinzen-ayhon-580a65436/)
+- [Instagram (@w1znn_)](https://www.instagram.com/w1znn_/)
