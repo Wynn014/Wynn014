@@ -12,7 +12,7 @@ I am a first-year BSIT student at TIP QC and an aspiring Cloud & Network Automat
 | :--- | :--- |
 | **Languages & Scripting** | C++, Python, C, Java, TypeScript, Lua, Bash / Shell, JavaScript, HTML, CSS |
 | **Linux & Desktop Systems** | Arch Linux (daily driver), Hyprland (Lua), Wayland, Caelestia Shell (Quickshell / QML), Ollama (local LLMs), GTK3 (`gtk-layer-shell`), systemd, Ubuntu, WSL |
-| **Networking & Home Lab** | TrueNAS SCALE (Docker & SMB), OpenWrt, Tailscale (Mesh VPN), Cisco Packet Tracer, Jellyfin, Immich, FileBrowser, Uptime Kuma, AdGuard Home, Portainer, OpenSSH, Termux |
+| **Networking & Home Lab** | TrueNAS SCALE (Docker & SMB), OpenWrt, Tailscale (Mesh VPN), Cisco Packet Tracer, Homepage, Homelab NOC, Jellyfin, Immich, FileBrowser, Uptime Kuma, AdGuard Home, Portainer, OpenSSH, Termux |
 | **Networking Concepts** | TCP/IP, Local Subnetting, WAN/LAN Bridging, VLANs, NAT & Firewall Rules (`iptables`), DHCP (`dnsmasq`), SSH Remote Management |
 | **Cloud, Automation & Dev Tools** | n8n, GitHub Actions, GitHub Pages, Discord & Telegram Bots, Google APIs & OAuth 2.0, AWS Amplify, Git, GitHub CLI (`gh`) |
 
@@ -20,8 +20,9 @@ I am a first-year BSIT student at TIP QC and an aspiring Cloud & Network Automat
 
 ## 🚀 Featured Projects
 
-- **[2026-portfolio](https://github.com/Wynn014/2026-portfolio)** ([Live Site](https://wynn014.github.io/2026-portfolio/)): Personal 2026 portfolio featuring my current roles, 22 verified 2026 certificates, 18 attended tech events, and projects, auto-deployed via GitHub Actions.
-- **TrueNAS Home Lab & Self-Hosted Stack**: Bare-metal TrueNAS SCALE server behind an OpenWrt router and Tailscale mesh VPN, running Docker services including Jellyfin, Immich, FileBrowser, n8n, Uptime Kuma, Portainer, and AdGuard Home.
+- **[2026-portfolio](https://github.com/Wynn014/2026-portfolio)** ([Live Site](https://wynn014.github.io/2026-portfolio/)): Personal 2026 portfolio featuring my current roles, 22 verified 2026 certificates, 19 attended tech events, and projects, auto-deployed via GitHub Actions.
+- **TrueNAS Home Lab & Self-Hosted Stack**: Bare-metal TrueNAS SCALE server behind an OpenWrt router and Tailscale mesh VPN, running Docker services including Homepage, Homelab NOC, Jellyfin, Immich, FileBrowser, n8n, Uptime Kuma, Portainer, and AdGuard Home, plus a Cryptomator AES-256 encrypted photo vault.
+- **[homelab-noc](https://github.com/Wynn014/homelab-noc)** ([Live demo](https://wynn014.github.io/homelab-noc/)): Dark-terminal Network Operations Center dashboard with real-time server-side health checks, interactive hop-by-hop route trace, port registry, and CIDR calculator.
 - **AI Fleet**: Self-hosted 24/7 multi-bot automation system running on TrueNAS, wired to Discord, Telegram, and n8n for daily calendar reminders, Japanese and Mandarin study drills, and weekly reviews.
 - **[dotfiles](https://github.com/Wynn014/dotfiles)**: Public Arch Linux + Hyprland (Lua) + Caelestia Shell setup with custom Python/GTK3 overlays, local Ollama integration, and a native C Wayland idle dimmer (`ext-idle-notify-v1`).
 - **[kumpleto-ph](https://github.com/Wynn014/kumpleto-ph)** ([Live Site](https://wynn014.github.io/kumpleto-ph/)): Hackathon web app focused on clear, trustworthy Philippine government information.
