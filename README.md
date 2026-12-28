@@ -23,11 +23,17 @@ I am a first-year BSIT student at TIP QC and an aspiring Cloud & Network Automat
 - **[2026-portfolio](https://github.com/Wynn014/2026-portfolio)** ([Live Site](https://wynn014.github.io/2026-portfolio/)): Personal 2026 portfolio featuring my current roles, 22 verified 2026 certificates, 19 attended tech events, and projects, auto-deployed via GitHub Actions.
 - **TrueNAS Home Lab & Self-Hosted Stack**: Bare-metal TrueNAS SCALE server behind an OpenWrt router and Tailscale mesh VPN, running Docker services including Homepage, Homelab NOC, Jellyfin, Immich, FileBrowser, n8n, Uptime Kuma, Portainer, and AdGuard Home, plus a Cryptomator AES-256 encrypted photo vault.
 - **[homelab-noc](https://github.com/Wynn014/homelab-noc)** ([Live demo](https://wynn014.github.io/homelab-noc/)): Dark-terminal Network Operations Center dashboard with real-time server-side health checks, interactive hop-by-hop route trace, port registry, and CIDR calculator.
-- **AI Fleet**: Self-hosted 24/7 multi-bot automation system running on TrueNAS, wired to Discord and n8n for daily calendar reminders, Japanese and Mandarin study drills, and weekly reviews.
+- **[truenas-ai-fleet](https://github.com/Wynn014/truenas-ai-fleet)**: Self-hosted multi-agent Discord AI bot built to run 24/7 in Docker on TrueNAS SCALE.
+- **[homelab-sentinel](https://github.com/Wynn014/homelab-sentinel)**: Simple local scripts that automatically back up and restore your Arch Linux laptop and TrueNAS server.
+- **[truenas-login-monitor](https://github.com/Wynn014/truenas-login-monitor)**: Lightweight script for TrueNAS SCALE that tracks admin login attempts and sends alerts.
 - **[dotfiles](https://github.com/Wynn014/dotfiles)**: Public Arch Linux + Hyprland (Lua) + Caelestia Shell setup with custom Python/GTK3 overlays, local Ollama integration, and a native C Wayland idle dimmer (`ext-idle-notify-v1`).
+- **[hypr-spatial-audio](https://github.com/Wynn014/hypr-spatial-audio)**: Simple spatial-audio daemon for Hyprland that shifts sound cues based on your active windows.
+- **[hypr-voice-orchestrator](https://github.com/Wynn014/hypr-voice-orchestrator)**: Local voice controller for Hyprland that opens, closes, and switches apps and windows by voice.
+- **[k8s-homelab-lab](https://github.com/Wynn014/k8s-homelab-lab)**: Simple hands-on Kubernetes lab using Docker, k3d, and kubectl with starter manifests and setup scripts.
+- **[prism](https://github.com/Wynn014/prism)**: Run multiple AI models on the same question and compare their answers side by side in a streaming terminal panel.
 - **[kumpleto-ph](https://github.com/Wynn014/kumpleto-ph)** ([Live Site](https://wynn014.github.io/kumpleto-ph/)): Hackathon web app focused on clear, trustworthy Philippine government information.
-- **[wyn-gitgame](https://github.com/Wynn014/wyn-gitgame)**: Interactive web project for learning Git workflows.
 - **[Networking](https://github.com/Wynn014/Networking)**: Personal networking study notes, topologies, and Packet Tracer labs.
+- **[cs-notes](https://github.com/Wynn014/cs-notes)**: Personal C++ and Python lesson notes and practice projects.
 
 ---
 
