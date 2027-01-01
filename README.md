@@ -12,16 +12,21 @@ I am a first-year BSIT student at TIP QC and an aspiring Cloud & Network Automat
 | :--- | :--- |
 | **Languages & Scripting** | C++, Python, C, Java, TypeScript, Lua, Bash / Shell, JavaScript, HTML, CSS |
 | **Linux & Desktop Systems** | Arch Linux (daily driver), Hyprland (Lua), Wayland, Caelestia Shell (Quickshell / QML), Ollama (local LLMs), GTK3 (`gtk-layer-shell`), systemd, Ubuntu, WSL |
-| **Networking & Home Lab** | TrueNAS SCALE (Docker & SMB), OpenWrt, Tailscale (Mesh VPN), Cisco Packet Tracer, Homepage, Homelab NOC, Jellyfin, Immich, FileBrowser, Uptime Kuma, AdGuard Home, Portainer, OpenSSH, Termux |
+| **Networking & Home Lab** | TrueNAS SCALE (Docker & SMB), OpenWrt, Tailscale (Mesh VPN), Cisco Packet Tracer, Homepage, Homelab NOC, Jellyfin, Immich, FileBrowser, Prometheus, Grafana, AdGuard Home, Portainer, OpenSSH, Termux |
 | **Networking Concepts** | TCP/IP, Local Subnetting, WAN/LAN Bridging, VLANs, NAT & Firewall Rules (`iptables`), DHCP (`dnsmasq`), SSH Remote Management |
-| **Cloud, Automation & Dev Tools** | n8n, GitHub Actions, GitHub Pages, Discord Bots, Google APIs & OAuth 2.0, AWS Amplify, Git, GitHub CLI (`gh`) |
+| **Cloud, Automation & Dev Tools** | n8n, Claude Code, OpenRouter, ntfy, GitHub Actions, GitHub Pages, Discord Bots, Google APIs & OAuth 2.0, AWS Amplify, Git, GitHub CLI (`gh`) |
 
 ---
 
 ## 🚀 Featured Projects
 
+- **Relay** *(private code)*: Android app that connects my phone to my laptop and home server over Tailscale: notes, study cards, files, and live screen control, with a server hub for when the laptop is off. Built with Claude Code.
+- **Dispatch** *(private code)*: Personal AI assistant with one lead and nine specialist roles. Uses Claude, free cloud models, or a local Ollama model offline, by text or voice. Built with Claude Code.
+- **Study Hub** *(private code)*: Flashcards for Japanese, Mandarin, networking, cloud, and coding, synced between laptop, phone, and Discord. Built with Claude Code.
+- **Arch Command Center** *(private code)*: Local dashboard for laptop and homelab health, services, and backups. Built with Claude Code.
+- **[homelab-n8n-workflows](https://github.com/Wynn014/homelab-n8n-workflows)**: Self-hosted n8n workflows for daily briefings, study drills, and homelab, backup, and security checks.
 - **[2026-portfolio](https://github.com/Wynn014/2026-portfolio)** ([Live Site](https://wynn014.github.io/2026-portfolio/)): Personal 2026 portfolio featuring my current roles, 22 verified 2026 certificates, 19 attended tech events, and projects, auto-deployed via GitHub Actions.
-- **TrueNAS Home Lab & Self-Hosted Stack**: Bare-metal TrueNAS SCALE server behind an OpenWrt router and Tailscale mesh VPN, running Docker services including Homepage, Homelab NOC, Jellyfin, Immich, FileBrowser, n8n, Uptime Kuma, Portainer, and AdGuard Home, plus a Cryptomator AES-256 encrypted photo vault.
+- **TrueNAS Home Lab & Self-Hosted Stack**: Bare-metal TrueNAS SCALE server behind an OpenWrt router and Tailscale mesh VPN, running Docker services including Homepage, Homelab NOC, Jellyfin, Immich, FileBrowser, n8n, Prometheus, Grafana, Portainer, and AdGuard Home, plus a Cryptomator AES-256 encrypted photo vault.
 - **[homelab-noc](https://github.com/Wynn014/homelab-noc)** ([Live demo](https://wynn014.github.io/homelab-noc/)): Dark-terminal Network Operations Center dashboard with real-time server-side health checks, interactive hop-by-hop route trace, port registry, and CIDR calculator.
 - **[truenas-ai-fleet](https://github.com/Wynn014/truenas-ai-fleet)**: Self-hosted multi-agent Discord AI bot built to run 24/7 in Docker on TrueNAS SCALE.
 - **[homelab-sentinel](https://github.com/Wynn014/homelab-sentinel)**: Simple local scripts that automatically back up and restore your Arch Linux laptop and TrueNAS server.
@@ -48,7 +53,7 @@ I am a first-year BSIT student at TIP QC and an aspiring Cloud & Network Automat
 
 * 💻 **Programming & Systems Tooling:** Building custom projects and desktop utilities in **Python, C++, C, TypeScript, and Lua** to strengthen core logic, IPC, and automation fundamentals.
 * 🐧 **Arch Linux & Wayland Engineering:** Maintaining a custom **Arch Linux + Hyprland + Caelestia** daily driver with automated `systemd` timers, dynamic wallpaper theming, local Ollama, and terminal-first workflows.
-* 🌐 **Self-Hosting & Workflow Automation:** Operating 24/7 Docker services on **TrueNAS SCALE** with **n8n**, **Uptime Kuma**, and **GitHub Actions** pipelines for personal and community automation.
+* 🌐 **Self-Hosting & Workflow Automation:** Operating 24/7 Docker services on **TrueNAS SCALE** with **n8n**, **Prometheus, Grafana**, and **GitHub Actions** pipelines for personal and community automation.
 * 📱 **Remote Systems & Mesh VPN:** Managing my home lab remotely using **Tailscale**, OpenSSH, and Termux across Arch Linux, Windows/WSL, and mobile.
 * 🛜 **Network Infrastructure & Diagnostics:** Running custom **OpenWrt** firmware on home-lab routing hardware, configuring VLANs, debugging DHCP handshakes, managing NAT/firewall rules, and modeling topologies in **Cisco Packet Tracer**.
 
