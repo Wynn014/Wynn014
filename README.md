@@ -2,7 +2,7 @@
 
 I am a first-year BSIT student at TIP QC and an aspiring Cloud & Network Automation Engineer. Beyond programming fundamentals, I build and run real systems: daily-driving Arch Linux on Wayland, self-hosting a TrueNAS SCALE home lab with OpenWrt and Tailscale, running a 24/7 multi-bot AI Fleet on Discord, and shipping practical web and automation workflows.
 
-🌐 **Live 2026 Portfolio:** [wynn014.github.io/2026-portfolio](https://wynn014.github.io/2026-portfolio/)
+🌐 **Live 2026 Portfolio:** [whinzenayhon.vercel.app](https://whinzenayhon.vercel.app/)
 
 ---
 
@@ -25,7 +25,7 @@ I am a first-year BSIT student at TIP QC and an aspiring Cloud & Network Automat
 - **Study Hub** *(private code)*: Flashcards for Japanese, Mandarin, networking, cloud, and coding, synced between laptop, phone, and Discord. Built with Claude Code.
 - **Arch Command Center** *(private code)*: Local dashboard for laptop and homelab health, services, and backups. Built with Claude Code.
 - **[homelab-n8n-workflows](https://github.com/Wynn014/homelab-n8n-workflows)**: Self-hosted n8n workflows for daily briefings, study drills, and homelab, backup, and security checks.
-- **[2026-portfolio](https://github.com/Wynn014/2026-portfolio)** ([Live Site](https://wynn014.github.io/2026-portfolio/)): Personal 2026 portfolio featuring my current roles, 22 verified 2026 certificates, 20 attended tech events, and projects, auto-deployed via GitHub Actions.
+- **[2026-portfolio](https://github.com/Wynn014/2026-portfolio)** ([Live Site](https://whinzenayhon.vercel.app/)): Personal 2026 portfolio featuring my current roles, 22 verified 2026 certificates, 20 attended tech events, and projects, auto-deployed via GitHub Actions.
 - **TrueNAS Home Lab & Self-Hosted Stack**: Bare-metal TrueNAS SCALE server behind an OpenWrt router and Tailscale mesh VPN, running Docker services including Homepage, Homelab NOC, Jellyfin, Immich, FileBrowser, n8n, Uptime Kuma, Prometheus, Grafana, Portainer, and AdGuard Home, plus a Cryptomator AES-256 encrypted photo vault.
 - **[homelab-noc](https://github.com/Wynn014/homelab-noc)** ([Live demo](https://wynn014.github.io/homelab-noc/)): Dark-terminal Network Operations Center dashboard with real-time server-side health checks, interactive hop-by-hop route trace, port registry, and CIDR calculator.
 - **[truenas-ai-fleet](https://github.com/Wynn014/truenas-ai-fleet)**: Self-hosted multi-agent Discord AI bot built to run 24/7 in Docker on TrueNAS SCALE.
@@ -70,7 +70,7 @@ I am a first-year BSIT student at TIP QC and an aspiring Cloud & Network Automat
 
 ## 🔗 Connect
 
-- [Portfolio](https://wynn014.github.io/2026-portfolio/)
+- [Portfolio](https://whinzenayhon.vercel.app/)
 - [LinkedIn](https://www.linkedin.com/in/whinzen-ayhon-580a65436/)
 - [Instagram (@w1znn_)](https://www.instagram.com/w1znn_/)
 - [Facebook](https://www.facebook.com/whinzen.ayhon)
